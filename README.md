@@ -1,73 +1,80 @@
-# React + TypeScript + Vite
+Um projeto de loja online moderna, desenvolvido com React, TypeScript, Vite e TailwindCSS.
+O objetivo é praticar consumo de API, componentização e estilização responsiva.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Tecnologias utilizadas
 
-Currently, two official plugins are available:
+⚛️ React — Biblioteca principal para criação da interface
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🧠 TypeScript — Tipagem estática e segurança no código
 
-## React Compiler
+⚡ Vite — Build rápido e leve para o ambiente de desenvolvimento
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🎨 TailwindCSS — Estilização moderna e responsiva
 
-## Expanding the ESLint configuration
+🌐 React Router DOM — Navegação entre páginas
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+🔄 React Query / Tanstack Query (se você estiver usando) — Controle de requisições
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+🔄 Zustand para controle global de estado , uso de persist para salvar dados do carrinho no Local Storage
+  
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+🧩 Funcionalidades
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Listagem de produtos com dados dinâmicos
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Exibição individual de produtos
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Página de detalhes do produto
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Carrinho de compras 
+
+Layout responsivo e adaptável
+
+Formatação de preços e avaliações
+
+⚙️ Instalação e uso
+
+Clone o repositório:
+
+git clone https://github.com/seu-usuario/nome-do-projeto.git
+
+
+Entre na pasta do projeto:
+
+cd nome-do-projeto
+
+
+Instale as dependências:
+
+npm install
+# ou
+yarn install
+
+
+Execute o projeto:
+
+npm run dev
+
+
+O projeto será executado em:
+👉 http://localhost:5173
+
+🧠 Aprendizados
+
+Durante o desenvolvimento deste projeto, foram explorados conceitos como:
+
+Tipagem de props e componentes com TypeScript
+
+Consumo de API externa (ex: FakeStore API)
+
+Componentização e reuso
+
+Estilização responsiva com Tailwind
+
+Organização de pastas e hooks personalizados
+
+💡 Próximos passos
+
+ Adicionar busca e filtro de produtos
+
+ Criar autenticação de usuários ( já existe uma rota protegida mas ainda não vinculei o login com essa rota protegida, mas por enquanto usando o zustand para fazer persist nos dados)
